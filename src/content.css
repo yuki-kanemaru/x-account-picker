@@ -57,6 +57,12 @@
   border-radius: 50%;
 }
 
+/* 新しいUIでは、並びの先頭にあるアイコンの直前へ置き、その場で重ねる。 */
+.x-account-picker.sx-bar.sx-over {
+  inset: auto;
+  align-self: flex-start;
+}
+
 .x-account-picker .sx-open:hover {
   background: rgba(0, 0, 0, 0.15);
 }
