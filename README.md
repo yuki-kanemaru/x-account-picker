@@ -6,7 +6,7 @@
 
 **Xのアカウントを切り替えずに、投稿するアカウントだけを選べるChrome拡張機能**
 
-![Version](https://img.shields.io/badge/version-1.0.0-1d9bf0)
+![Version](https://img.shields.io/badge/version-1.0.1-1d9bf0)
 ![Chrome 114+](https://img.shields.io/badge/Chrome-114%2B-1d9bf0)
 [![License: MIT](https://img.shields.io/badge/license-MIT-1d9bf0)](LICENSE)
 

@@ -1,6 +1,6 @@
 {
   "name": "x-account-picker",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "description": "Xの投稿欄で、アカウントを切り替えずに投稿するアカウントを選べるChrome拡張機能",

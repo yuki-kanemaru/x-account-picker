@@ -128,48 +128,13 @@
   display: none !important;
 }
 
-.x-account-picker .sx-menu {
-  position: fixed;
-  box-sizing: border-box;
-  margin: 0;
-  border: 1px solid var(--sx-line);
-  border-radius: 12px;
-  background: var(--sx-bg);
-  color: var(--sx-fg);
-  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.28);
-}
-
-.x-account-picker .sx-menu {
-  inset: auto;
-  width: 280px;
-  max-height: 320px;
-  padding: 6px;
-  overflow-y: auto;
-}
-
 .x-account-picker .sx-menu:not(:popover-open),
 .x-account-picker.sx-notice:not(:popover-open) {
   display: none;
 }
 
-.x-account-picker .sx-option {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  width: 100%;
-  padding: 8px;
-  border-radius: 8px;
-  text-align: left;
-}
-
 .x-account-picker .sx-option[aria-selected="true"] {
   background: var(--sx-hover);
-}
-
-.x-account-picker .sx-option img,
-.x-account-picker .sx-option .sx-blank {
-  width: 32px;
-  height: 32px;
 }
 
 .x-account-picker .sx-names {
@@ -183,11 +148,6 @@
 
 .x-account-picker .sx-sub {
   color: var(--sx-sub);
-}
-
-.x-account-picker .sx-message {
-  margin: 0;
-  padding: 8px;
 }
 
 /* Xの「ポストを削除しました」などのトーストに合わせる。 */
@@ -243,4 +203,53 @@
   padding: 0;
   color: var(--sx-accent);
   font-weight: 700;
+}
+
+/* アカウントの一覧。X本来のメニューの見た目に合わせる。 */
+.x-account-picker .sx-menu {
+  position: fixed;
+  inset: auto;
+  box-sizing: border-box;
+  width: 340px;
+  max-width: calc(100vw - 16px);
+  max-height: 336px;
+  margin: 0;
+  padding: 8px 0;
+  overflow-y: auto;
+  background: var(--sx-bg);
+  color: var(--sx-fg);
+  border: 0;
+  border-radius: 16px;
+  box-shadow: 0 0 15px rgba(101, 119, 134, 0.2), 0 0 3px 1px rgba(101, 119, 134, 0.15);
+  font-family: TwitterChirp, "Segoe UI", Meiryo, sans-serif;
+  font-size: 15px;
+  line-height: 20px;
+}
+
+.x-account-picker[data-theme="dark"] .sx-menu {
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.2), 0 0 3px 1px rgba(255, 255, 255, 0.15);
+}
+
+.x-account-picker .sx-message {
+  margin: 0;
+  padding: 8px 16px;
+}
+
+.x-account-picker .sx-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 10px 16px;
+  text-align: left;
+}
+
+.x-account-picker .sx-option img,
+.x-account-picker .sx-option .sx-blank {
+  width: 40px;
+  height: 40px;
+}
+
+.x-account-picker .sx-option:hover {
+  background: var(--sx-hover);
 }
