@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "X Account Picker",
+  "version": "1.0.0",
+  "description": "Xの投稿欄で、アカウントを切り替えずに投稿するアカウントを選べます。",
+  "minimum_chrome_version": "114",
+  "icons": {
+    "16": "src/icons/icon-16.png",
+    "32": "src/icons/icon-32.png",
+    "48": "src/icons/icon-48.png",
+    "128": "src/icons/icon-128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://x.com/*"],
+      "js": ["src/net.js", "src/page.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": ["https://x.com/*"],
+      "js": ["src/core.js", "src/content.js"],
+      "css": ["src/content.css"],
+      "run_at": "document_start"
+    }
+  ]
+}
